@@ -1,0 +1,141 @@
+
+
+.main-content {
+  padding: 2rem;
+  background-color: #f9f9f9;
+  min-height: 100vh;
+  min-width: 80%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.amount-container {
+  max-width: 200%;
+  margin: 0 auto;
+}
+
+.total-amount {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+  color: #2c3e50;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.card-header {
+  
+  margin-bottom: 0.8rem;
+}
+
+.card-header h3 {
+  font-size: 1.1rem;
+  color: #34495e;
+  margin: 0;
+}
+
+.file-amount {
+  font-weight: bold;
+  color: #27ae60;
+  font-size: 1rem;
+}
+
+.file-date,
+.transaction-count {
+  font-size: 0.95rem;
+  color: #7f8c8d;
+  margin-bottom: 0.5rem;
+}
+
+.expanded {
+  border: 2px solid #3498db;
+}
+
+.transactions {
+  margin-top: 1rem;
+  border-top: 1px solid #e0e0e0;
+  padding-top: 1rem;
+}
+
+.transactions h4 {
+  font-size: 1.05rem;
+  color: #2980b9;
+  margin-bottom: 0.5rem;
+}
+
+.transactions ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.transactions li {
+  font-size: 0.95rem;
+  color: #2c3e50;
+  margin-bottom: 0.3rem;
+  padding-left: 1rem;
+  position: relative;
+}
+
+.transactions li::before {
+  content: "•";
+  color: #3498db;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+#amount-loader {
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #4a90e2;
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+/* Loader animation */
+.loader {
+  margin-bottom: 1rem;
+  border: 6px solid #f3f3f3;
+  border-top: 6px solid #4a90e2;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  animation: spin 1s linear infinite;
+  display: block;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Message d'erreur */
+.error-message {
+  color: #b00020;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 1rem;
+}

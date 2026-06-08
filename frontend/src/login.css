@@ -1,0 +1,132 @@
+/* login.css */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #f3f4f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.login-container {
+  width: 100%;
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-wrapper {
+  width: 100%;
+  max-width: 900px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  display: flex;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+/* Left panel: welcome + logo/message */
+.login-left {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+}
+
+.login-left h1 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  font-weight: 700;
+  
+}
+
+.login-left p {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+/* Right panel: form */
+.login-right {
+  width: 50%;
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-right h2 {
+  font-size: 1.75rem;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.login-right form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-right input {
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border 0.2s ease;
+}
+
+.login-right input:focus {
+  border-color: #4ade80;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(74, 222, 128, 0.3);
+}
+
+.login-right button {
+  padding: 0.75rem 1rem;
+  background-color: #4ade80;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-right button:hover {
+  background-color: #22c55e;
+}
+
+.login-right a {
+  margin-top: 1rem;
+  text-align: center;
+  color: #4b5563;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.login-right a:hover {
+  color: #111827;
+}
+
+/* Responsive for tablets/mobile */
+@media (max-width: 1024px) {
+  .login-wrapper {
+    flex-direction: column;
+  }
+
+  .login-left,
+  .login-right {
+    width: 100%;
+  }
+
+  .login-left {
+    padding: 2rem;
+  }
+
+  .login-right {
+    padding: 2rem;
+  }
+}

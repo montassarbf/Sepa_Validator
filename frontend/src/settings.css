@@ -1,0 +1,92 @@
+
+.tab-content{
+    width: 100%;
+}
+
+/* ========= Card ========= */
+.card {
+    margin-bottom: 1.5rem;
+    box-shadow: 0 1px 15px 1px rgba(52, 40, 104, .08);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 900px;
+    width: 100%;
+    word-wrap: break-word;
+    background-color: #fff;
+    background-clip: border-box;
+    border: 1px solid #e5e9f2;
+    border-radius: .2rem;
+}
+
+/* ========= Card Header ========= */
+.card-header {
+    padding: .75rem 1.25rem;
+    margin-bottom: 0;
+    color: inherit;
+    background-color: #fff;
+    border-bottom: 1px solid #e5e9f2;
+}
+.card-header:first-child {
+    border-radius: calc(.2rem - 1px) calc(.2rem - 1px) 0 0;
+}
+
+/* ========= Card Title ========= */
+.card-title {
+    margin-bottom: 0;
+    font-size: 1.25rem;
+    font-weight: 500;
+}
+
+/* ========= List Group (Tabs) ========= */
+.list-group-item {
+    cursor: pointer;
+}
+.list-group-item.active {
+    background-color: #007bff;
+    border-color: #007bff;
+    color: #fff;
+}
+
+/* ========= Image Upload Section ========= */
+.text-center img {
+    border-radius: 50%;
+    display: block;
+    margin: auto;
+}
+
+.text-center .btn {
+    margin-top: 10px;
+    padding: 6px 12px;
+}
+
+/* ========= Buttons ========= */
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+.btn-primary:hover {
+    background-color: #0069d9;
+    border-color: #0062cc;
+}
+
+/* ========= Form Controls ========= */
+.form-control {
+    font-size: 0.95rem;
+}
+
+/* ========= Tab Content Padding ========= */
+.tab-content {
+    padding-top: 1rem;
+}
+
+/* ========= Dropdown in Header ========= */
+.card-actions {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+}
+
+.dropdown-menu a {
+    cursor: pointer;
+}

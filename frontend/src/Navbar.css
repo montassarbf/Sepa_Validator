@@ -1,0 +1,246 @@
+/* src/components/navbar.css */
+:root {
+  --sidebar-expanded-width: 250px;
+  --sidebar-expanded-height: 100%;
+  --sidebar-collapsed-width: 60px;
+  --sidebar-bg: #33383e;
+  --sidebar-text: #ffffff;
+  --link-hover-bg: #2b2f34;
+  --content-bg: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html, #root {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--content-bg);
+  overflow-x: hidden;
+}
+
+.wrapper {
+  display: flex;
+  height: 100%;
+  width: 100%;
+}
+
+/* SIDEBAR */
+#sidebar {
+  width: var(--sidebar-expanded-width);
+  background: var(--sidebar-bg);
+  color: var(--sidebar-text);
+  height: var(--sidebar-expanded-height);
+  position: fixed;
+  transition: width 0.3s;
+  overflow: hidden;
+  height: 100%;
+}
+
+#sidebar.collapsed {
+  width: var(--sidebar-collapsed-width);
+  padding-top: 25px;
+}
+
+/* Collapse button */
+#sidebarCollapse {
+  position: absolute;
+  top: 20px;
+  right: 15px;
+  background: var(--link-hover-bg);
+  border: none;
+  color: var(--sidebar-text);
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: transform 0.3s;
+  font-size: 1rem;
+  
+}
+
+/* Avatar */
+.logo {
+  width: 100px;
+  height: 100px;
+  background-position: center;
+  background-size: cover;
+  border-radius: 50%;
+  margin: 20px auto 20px;
+  border: 3px solid #fff;
+  transition: width 0.3s, height 0.3s, margin 0.3s;
+}
+
+#sidebar.collapsed .logo {
+  width: 50px;
+  height: 50px;
+  margin-top: 50px;
+  
+}
+
+/* Profile info */
+.profile-info {
+  text-align: center;
+  transition: opacity 0.3s;
+}
+
+#sidebar.collapsed .profile-info {
+  opacity: 0;
+}
+
+/* Menu */
+.components {
+  list-style: none;
+  padding: 0;
+  margin: 5px;
+}
+
+.components li {
+  display: flex;
+  align-items: center;
+}
+
+.components li a {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 12px 20px;
+  color: var(--sidebar-text);
+  text-decoration: none;
+  position: relative;
+  transition: background 0.2s;
+}
+
+#sidebar.collapsed .components li a {
+  justify-content: center;
+  padding: 12px 0;
+  
+}
+
+.components li a:hover,
+.components li.active > a {
+  background: var(--link-hover-bg);
+  border-radius: 5px;
+  
+}
+
+.components li svg {
+  margin-right: 15px;
+  font-size: 1.2rem;
+  color: #ffffff;
+}
+.icons{
+  fill: var(--content-bg);
+}
+#sidebar.collapsed .components li svg {
+  margin: 5px;
+}
+
+.components li span.label {
+  flex: 1;
+  white-space: nowrap;
+  transition: opacity 0.3s;
+}
+
+#sidebar.collapsed .components li span.label {
+  opacity: 0;
+}
+#content {
+  flex: 1;
+  padding: 20px;
+  margin-left: var(--sidebar-expanded-width);
+  transition: margin-left 0.3s;
+  
+}
+
+/* Quand la sidebar est réduite */
+.wrapper #sidebar.collapsed + #content {
+  margin-left: var(--sidebar-collapsed-width);
+}
+
+/* Lien actif */
+#sidebar .components li a.active{
+  background: var(--link-hover-bg);
+  border-radius: 5px;
+}
+
+/* Indicateur visuel (barre à gauche) */
+#sidebar .components li a.active::before{
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  bottom: 8px;
+  width: 4px;
+  background: #ffffff;
+  border-radius: 0 4px 4px 0;
+}
+
+/* Optionnel: icône plus visible quand actif */
+#sidebar .components li a.active svg{
+  color: #ffffff;
+}
+.split-text-container {
+    display: flex;
+    font-size: 1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #fff;
+    overflow: hidden;
+}
+
+.text-part {
+    display: inline-block;
+    position: relative;
+    transform: translateX(0);
+    animation-duration: 2s;
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards;
+    display: flex;
+    font-size: 1rem;
+    padding-left: 10px;
+    padding-top: 25px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #fff;
+    overflow: hidden;
+    z-index: -1;
+}
+
+.text-part.left {
+    transform: translateX(-200%);
+    animation-name: slide-in-left;
+}
+
+.text-part.right {
+    transform: translateX(200%);
+    animation-name: slide-in-right;
+}
+
+@keyframes slide-in-left {
+    0% {
+        transform: translateX(-200%);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+
+@keyframes slide-in-right {
+    0% {
+        transform: translateX(200%);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}

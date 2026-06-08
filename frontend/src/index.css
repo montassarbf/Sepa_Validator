@@ -1,0 +1,133 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f9fafb;
+  margin: 0;
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+  color: #4a90e2;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+.navbar {
+  display: flex;
+  gap: 15px;
+  background: #0047ab;
+  padding: 15px 30px;
+  align-items: center;
+  color: white;
+}
+
+.navbar a {
+  color: white;
+  font-weight: 600;
+}
+
+.btn-logout {
+  margin-left: auto;
+  background: #e94e1b;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.btn-logout:hover {
+  background: #c63500;
+}
+
+.main-container {
+  padding: 30px;
+  max-width: 800px;
+  margin: auto;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 5px 10px rgb(0 0 0 / 0.1);
+  min-height: 80vh;
+}
+
+.auth-container, .upload-container, .history-container, .profile-container {
+  min-width: 500px;
+  margin: 20px;
+}
+
+.auth-form input, .profile-edit-form input, textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin: 10px 0 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: monospace;
+  resize: vertical;
+}
+
+.auth-form button, .profile-edit-form button, .upload-container button, .history-container button {
+  background: #4a90e2;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.auth-form button:hover,
+.profile-edit-form button:hover,
+.upload-container button:hover,
+.history-container button:hover {
+  background: #357ab8;
+}
+
+.error-msg {
+  color: #e94e1b;
+  font-weight: 600;
+}
+
+.success-msg {
+  color: #28a745;
+  font-weight: 600;
+}
+
+.info-msg {
+  color: #4a90e2;
+  font-weight: 600;
+}
+
+.profile-info p {
+  font-size: 1.1rem;
+  margin: 8px 0;
+}
+
+.profile-info button {
+  margin-top: 15px;
+}
+
+.profile-edit-form label {
+  display: block;
+  margin: 10px 0 5px;
+}
+
+.profile-edit-form input {
+  font-family: inherit;
+}
+
+.history-item {
+  background: #f1f5f9;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.history-item p {
+  margin: 6px 0;
+}
